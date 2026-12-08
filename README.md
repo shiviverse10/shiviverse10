@@ -1,9 +1,9 @@
 
 <h1 align="center">Hi 👋, I'm Shivangi</h1>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Science+Graduate;Software+Engineering;Full+Stack+Development;Turning+Ideas+Into+Code" alt="Typing SVG" />
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=shiviverse10&label=Profile%20Views&color=8b5cf6&style=flat" alt="Profile Views" />
@@ -47,7 +47,7 @@
 ### Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js" alt="Programming Languages"/>
+  <img src="https://skillicons.dev/icons?i=cpp,java,js" alt="Programming Languages"/>
 </p>
 
 ### Frontend Development
@@ -86,11 +86,9 @@
 
 ---
 
-## 💻 Most Used Languages
-
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shiviverse10&theme=tokyonight" />
-</p>
+</p> -->
 
 ---
 
