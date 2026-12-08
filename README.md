@@ -53,7 +53,7 @@
 ### Frontend Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap" alt="Frontend"/>
+  <img src="https://skillicons.dev/icons?i=html,css,react" alt="Frontend"/>
 </p>
 
 ### Backend Development
@@ -65,22 +65,31 @@
 ### Databases
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" alt="Databases"/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Databases"/>
 </p>
 
 ### Developer Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman" alt="Developer Tools"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Developer Tools"/>
 </p>
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=shiviverse10&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiviverse10&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shiviverse10&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shiviverse10&theme=tokyonight" />
+</p>
+
+---
+
+## 💻 Most Used Languages
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shiviverse10&theme=tokyonight" />
 </p>
 
 ---
@@ -88,7 +97,7 @@
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=shiviverse10&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=shiviverse10&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -96,8 +105,9 @@
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shiviverse10&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shiviverse10&theme=tokyonight" />
 </p>
+
 
 ---
 
