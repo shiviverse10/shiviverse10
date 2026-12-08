@@ -76,22 +76,6 @@
 
 ---
 
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shiviverse10&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shiviverse10&theme=tokyonight" />
-</p>
-
----
-
-<!-- <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shiviverse10&theme=tokyonight" />
-</p> -->
-
----
-
 ## 🔥 GitHub Streak
 
 <p align="center">
