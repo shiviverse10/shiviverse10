@@ -1,9 +1,13 @@
 
 <h1 align="center">Hi 👋, I'm Shivangi</h1>
 
-<!-- <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Science+Graduate;Software+Engineering;Full+Stack+Development;Turning+Ideas+Into+Code" alt="Typing SVG" />
-</p> -->
+<h3 align="center">
+  Computer Science Graduate | Software Engineering 
+</h3>
+
+<p align="center">
+  Building solutions through code, creativity, and innovation.
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=shiviverse10&label=Profile%20Views&color=8b5cf6&style=flat" alt="Profile Views" />
@@ -42,39 +46,15 @@
 
 ---
 
-## 💻 Tech Stack
 
-### Programming Languages
+## 💻 Languages & Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,java,js" alt="Programming Languages"/>
-</p>
-
-### Frontend Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react" alt="Frontend"/>
-</p>
-
-### Backend Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend"/>
-</p>
-
-### Databases
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Databases"/>
-</p>
-
-### Developer Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Developer Tools"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,java,js,html,css,react,nodejs,express,mongodb,mysql,git,github,vscode,postman&perline=10" alt="Languages and Tools" />
 </p>
 
 ---
+
 
 ## 🔥 GitHub Streak
 
